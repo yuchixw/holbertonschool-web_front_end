@@ -1,0 +1,19 @@
+:root {
+    --color-light-grey: #f3f3f3;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+a:visited {
+    font-style: italic;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:active {
+    background-color: var(--color-light-grey);
+}
